@@ -32,4 +32,4 @@ Baisses :
   neo3-65 Shining Gyarados (Neo Revelation) 540.83 € · bas 149.99 · moy 930.2 · 1j 145 · 7j 398.05 · 30j 872.03 · var -54.4
   ex9-6 Kyogre (Emerald) 25.98 € · bas 3.88 · moy 50.58 · 1j 14.5 · 7j 18.85 · 30j 39.82 · var -52.7
   smp-SM109 Ash's Pikachu (SM Black Star Promos) 61.36 € · bas 14 · moy 108.1 · 1j 34.5 · 7j 39.28 · 30j 82.63 · var -52.5
-Durée : 2 s
+Durée : 1 s
