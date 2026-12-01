@@ -10,26 +10,26 @@ Plus chères :
   ecard3-32 Umbreon (Skyridge) 2530.89 € · bas 550 · moy 3930 · 1j 1850 · 7j 2034.87 · 30j 1801.25 · var 13
   30th-R Mew (30th Celebration) 2476.65 € · bas 2000 · moy 2862.86 · 1j 1800 · 7j 2730 · 30j 2836.32 · var -3.7
   30th-B Mew (30th Celebration) 2230.17 € · bas 2000 · moy 2620.24 · 1j 2650 · 7j 2189.07 · 30j 2463.72 · var -11.1
-  ex7-99 Rocket's Mewtwo ex (Team Rocket Returns) 1790.55 € · bas 252.72 · moy 714.11 · 1j 160 · 7j 663.22 · 30j 1292.83 · var null
+  ex7-99 Rocket's Mewtwo ex (Team Rocket Returns) 1790.55 € · bas 252.72 · moy 205 · 1j 160 · 7j 663.22 · 30j 1292.83 · var null
   ex6-105 Charizard ex (FireRed & LeafGreen) 1727.08 € · bas 80 · moy 1933 · 1j 99 · 7j 1261.55 · 30j 850.94 · var 48.3
   ru1-7 Pikachu (Pokémon Rumble) 1623.65 € · bas 150 · moy 1903.17 · 1j 274 · 7j 1535.38 · 30j 1201.31 · var 27.8
   swsh7-215 Umbreon VMAX (Evolving Skies) 1586.75 € · bas 250 · moy 2118.58 · 1j 1575 · 7j 1546.66 · 30j 1839.07 · var -15.9
 Hausses :
   ex15-91 Dragonite ex δ (Dragon Frontiers) 537.62 € · bas 65 · moy 853.39 · 1j 125 · 7j 630.81 · 30j 255.26 · var 147.1
   pop6-15 Piplup (POP Series 6) 20.91 € · bas 0.5 · moy 9.66 · 1j 9 · 7j 24.43 · 30j 9.94 · var 145.8
-  lc-10 Flareon (Legendary Collection) 111.51 € · bas 7.5 · moy 170.67 · 1j 18 · 7j 136.62 · 30j 57.43 · var 137.9
-  swshp-SWSH036 Arctozolt (SWSH Black Star Promos) 36.14 € · bas 4.49 · moy 59.1 · 1j 32 · 7j 49.91 · 30j 20.99 · var 137.8
-  smp-SM219 Entei (SM Black Star Promos) 54.57 € · bas 14 · moy 76.19 · 1j 22.5 · 7j 77.12 · 30j 32.43 · var 137.8
+  swshp-SWSH036 Arctozolt (SWSH Black Star Promos) 36.68 € · bas 4.49 · moy 59.1 · 1j 33.96 · 7j 51.91 · 30j 21.58 · var 140.5
+  lc-10 Flareon (Legendary Collection) 111.51 € · bas 7.5 · moy 70.24 · 1j 18 · 7j 136.62 · 30j 57.43 · var 137.9
   ecard3-14 Kabutops (Skyridge) 385.12 € · bas 40 · moy 178.5 · 1j 150 · 7j 566.55 · 30j 245.1 · var 131.2
   xyp-XY186 Magearna (XY Black Star Promos) 161.96 € · bas 40 · moy 206.33 · 1j 500 · 7j 162.99 · 30j 72.59 · var 124.5
-  sm5-141 Glaceon GX (Ultra Prism) 106.35 € · bas 6 · moy 105.63 · 1j 24.5 · 7j 130.79 · 30j 58.67 · var 122.9
+  smp-SM220 Phione (SM Black Star Promos) 31.51 € · bas 4 · moy 19 · 1j 20 · 7j 32.27 · 30j 14.82 · var 117.7
+  bw4-100 Emboar (Next Destinies) 130.37 € · bas 15 · moy 251.33 · 1j 14 · 7j 154.71 · 30j 71.49 · var 116.4
 Baisses :
   sm11-226 Mega Sableye & Tyranitar GX (Unified Minds) 155 € · bas 30 · moy 205.83 · 1j 100 · 7j 120.19 · 30j 294.45 · var -59.2
   ex1-100 Magmar ex (Ruby & Sapphire) 24.46 € · bas 5 · moy 42.64 · 1j 12.5 · 7j 18.67 · 30j 44.58 · var -58.1
   ex1-103 Sneasel ex (Ruby & Sapphire) 42.39 € · bas 9.87 · moy 38.67 · 1j 20.5 · 7j 29.98 · 30j 71.3 · var -58
-  dp1-121 Infernape (Diamond & Pearl) 21.63 € · bas 5.5 · moy 38.68 · 1j 24.98 · 7j 22.37 · 30j 51.27 · var -56.4
-  dc1-15 Team Magma's Groudon EX (Double Crisis) 335.47 € · bas 40 · moy 160.55 · 1j 192.5 · 7j 210 · 30j 460.28 · var -54.4
-  neo3-65 Shining Gyarados (Neo Revelation) 540.83 € · bas 149.99 · moy 930.2 · 1j 145 · 7j 398.05 · 30j 872.03 · var -54.4
+  neo3-65 Shining Gyarados (Neo Revelation) 540.83 € · bas 149.99 · moy 460.04 · 1j 145 · 7j 398.05 · 30j 872.03 · var -54.4
+  xy10-116 Glaceon EX (Fates Collide) 34.21 € · bas 10 · moy 39.39 · 1j 55.9 · 7j 33.41 · 30j 72.23 · var -53.7
   ex9-6 Kyogre (Emerald) 25.98 € · bas 3.88 · moy 50.58 · 1j 14.5 · 7j 18.85 · 30j 39.82 · var -52.7
-  smp-SM109 Ash's Pikachu (SM Black Star Promos) 61.36 € · bas 14 · moy 108.1 · 1j 34.5 · 7j 39.28 · 30j 82.63 · var -52.5
+  dp7-96 Dusknoir (Stormfront) 28.81 € · bas 7 · moy 41.84 · 1j 35 · 7j 31.93 · 30j 67 · var -52.3
+  dp2-122 Lucario (Mysterious Treasures) 57.24 € · bas 14.99 · moy 82.41 · 1j 35 · 7j 43.11 · 30j 90.01 · var -52.1
 Durée : 1 s

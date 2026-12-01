@@ -1,4 +1,4 @@
-Scellé : 5201 produits ({"b":831,"d":632,"k":561,"r":13,"t":579,"e":174,"c":1139,"p":700,"o":28,"l":510,"g":34}), 2256 avec image TCGplayer (43 %, dont 171 au 2e passage), 685 groupes TCGplayer lus, 3196 produits scellés TCGplayer.
+Scellé : 5201 produits ({"b":831,"d":632,"k":561,"r":13,"t":579,"e":174,"c":1139,"p":700,"o":28,"l":510,"g":34}), 2256 avec image TCGplayer (43 %, dont 171 au 2e passage), 685 groupes TCGplayer lus, 3197 produits scellés TCGplayer.
 Exemples du 2e passage :
   EX Deoxys Booster  →  Deoxys Booster Pack
   EX Emerald Booster  →  Emerald Booster Pack
@@ -29,7 +29,7 @@ Exemples du 2e passage :
 2026-11 l Next Destinies: 3-Pack Blister (Riolu) — 0 € — img 0
 2026-11 b 30th Celebration JP Gym Promo Booster — 12.95 € — img 0
 2026-11 b Plasma Storm Sleeved Booster — 0 € — img 98526
-2026-11 b XY Sleeved Booster — 0 € — img 542096
+2026-11 b XY Sleeved Booster — 0 € — img 272648
 2026-11 b Roaring Skies Sleeved Booster — 0 € — img 697502
 2026-11 b Steam Siege Sleeved Booster — 0 € — img 268448
 2026-11 b Primal Clash Sleeved Booster — 0 € — img 546608
@@ -64,4 +64,4 @@ Exemples du 2e passage :
 2026-11 d Aura Storm Booster Box — 0 € — img 0
 2026-11 b Aura Storm Booster — 0 € — img 0
 2026-11 c Stellar Pikachu Exclusive Gift Box — 0 € — img 0
-2026-11 e Flowing Fists Elite Trainer Box — 99.93 € — img 735050
+2026-11 e Flowing Fists Elite Trainer Box — 97.4 € — img 735050
