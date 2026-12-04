@@ -1,5 +1,5 @@
-Couverture — 2026-12-03T02:37:49.796Z
-Extensions sorties depuis le 2024-12-03 : cartes annoncées par TCGdex mais pas encore saisies
+Couverture — 2026-12-04T04:29:04.707Z
+Extensions sorties depuis le 2024-12-04 : cartes annoncées par TCGdex mais pas encore saisies
   [en] rien à signaler
   [fr] rien à signaler
   [de] rien à signaler
@@ -29,13 +29,13 @@ TCGplayer (en) : 36 groupes récents comparés à TCGdex
   = ME: 30th Celebration Classic Collection : 30 cartes, même extension que chez TCGdex sous un autre nom (rien à ajouter)
   = EX Trainer Kit 1: Latias & Latios : 10 cartes, même extension que chez TCGdex sous un autre nom (rien à ajouter)
   = EX Trainer Kit 2: Plusle & Minun : 12 cartes, même extension que chez TCGdex sous un autre nom (rien à ajouter)
-  ✗ Nintendo Promos (2026-12-02) : 64 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
-  ✗ Alternate Art Promos (2026-12-02) : 54 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
-  ✗ Blister Exclusives (2026-12-02) : 146 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
-  ✗ First Partner Pack (2026-12-02) : 24 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
-  ✗ Miscellaneous Cards & Products (2026-12-02) : 516 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
-  ✗ Pikachu World Collection Promos (2026-12-02) : 17 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
-  ✗ Professor Program Promos (2026-12-02) : 62 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Nintendo Promos (2026-12-03) : 64 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Alternate Art Promos (2026-12-03) : 54 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Blister Exclusives (2026-12-03) : 146 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ First Partner Pack (2026-12-03) : 24 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Miscellaneous Cards & Products (2026-12-03) : 516 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Pikachu World Collection Promos (2026-12-03) : 17 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Professor Program Promos (2026-12-03) : 62 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
 
 TCGplayer (ja) : 42 groupes récents comparés à TCGdex
   ✗ M7: Aura Seeker (2026-11-27) : 114 cartes chez TCGplayer, extension absente de TCGdex → ajoutée
@@ -47,6 +47,6 @@ TCGplayer (ja) : 42 groupes récents comparés à TCGdex
   = MBD: MEGA Starter Set Mega Diancie ex : 22 cartes, même extension que chez TCGdex sous un autre nom (rien à ajouter)
   ⚠ M-P Promotional Cards → M-P : TCGdex 132 / TCGplayer 164 → 32 ajoutées (052/M-P, 082/M-P, 152/M-P, 083/M-P, 084/M-P, 135/M-P…)
   ⚠ m1L: Mega Brave → M1L : TCGdex 92 / TCGplayer 93 → 1 ajoutées (151/165)
-  ✗ Vending Machine cards Series 3 (Green) (2026-12-02) : 5 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Vending Machine cards Series 3 (Green) (2026-12-03) : 5 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
 
 Cartes ajoutées (absentes de TCGdex) : 266 dans 6 extensions nouvelles + extensions incomplètes

@@ -1,5 +1,5 @@
 TCGdex : 202 extensions, 21439 cartes
-Fiches lues cette nuit : 19 / 19 à lire ; correspondances connues : 20215
+Fiches lues cette nuit : 0 / 0 à lire ; correspondances connues : 20215
 Vitrine : 40 plus chères (1re : Charizard 4700.42 €), 30 hausses, 30 baisses, 30 cartes de Delta Reign, 30th Celebration, 30th Classic Collection
 Plus chères :
   ecard3-146 Charizard (Skyridge) 4700.42 € · bas 550 · moy 2700 · 1j 2700 · 7j 5269.77 · 30j 4052.03 · var 30.1
@@ -32,4 +32,4 @@ Baisses :
   neo3-65 Shining Gyarados (Neo Revelation) 604.55 € · bas 149.99 · moy 460.04 · 1j 145 · 7j 398.05 · 30j 872.03 · var -54.4
   xy10-116 Glaceon EX (Fates Collide) 34.21 € · bas 10 · moy 39.39 · 1j 55.9 · 7j 33.41 · 30j 72.23 · var -53.7
   ex9-6 Kyogre (Emerald) 25.98 € · bas 3.88 · moy 50.58 · 1j 14.5 · 7j 18.85 · 30j 39.82 · var -52.7
-Durée : 1 s
+Durée : 3 s
