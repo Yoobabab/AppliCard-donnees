@@ -32,4 +32,4 @@ Baisses :
   smp-SM109 Ash's Pikachu (SM Black Star Promos) 46.99 € · bas 14 · moy 109.59 · 1j 80 · 7j 37.07 · 30j 84.13 · var -55.9
   xy9-117 Espeon EX (BREAKpoint) 80.96 € · bas 12 · moy 98.14 · 1j 100 · 7j 63.99 · 30j 144.01 · var -55.6
   xy9-123 Gyarados EX (BREAKpoint) 185.51 € · bas 18 · moy 242.51 · 1j 190 · 7j 145.87 · 30j 327.94 · var -55.5
-Durée : 3 s
+Durée : 1 s

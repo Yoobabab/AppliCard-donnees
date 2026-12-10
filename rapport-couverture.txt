@@ -1,5 +1,5 @@
-Couverture — 2026-12-09T16:57:39.368Z
-Extensions sorties depuis le 2024-12-09 : cartes annoncées par TCGdex mais pas encore saisies
+Couverture — 2026-12-10T18:29:27.957Z
+Extensions sorties depuis le 2024-12-10 : cartes annoncées par TCGdex mais pas encore saisies
   [en] rien à signaler
   [fr] rien à signaler
   [de] rien à signaler
@@ -29,9 +29,9 @@ TCGplayer (en) : 31 groupes récents comparés à TCGdex
   = ME: 30th Celebration Classic Collection : 30 cartes, même extension que chez TCGdex sous un autre nom (rien à ajouter)
   = EX Trainer Kit 1: Latias & Latios : 10 cartes, même extension que chez TCGdex sous un autre nom (rien à ajouter)
   = EX Trainer Kit 2: Plusle & Minun : 12 cartes, même extension que chez TCGdex sous un autre nom (rien à ajouter)
-  ✗ Blister Exclusives (2026-12-08) : 146 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
-  ✗ First Partner Pack (2026-12-08) : 24 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
-  ✗ Miscellaneous Cards & Products (2026-12-08) : 517 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Blister Exclusives (2026-12-09) : 146 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ First Partner Pack (2026-12-09) : 24 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Miscellaneous Cards & Products (2026-12-09) : 517 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
 
 TCGplayer (ja) : 41 groupes récents comparés à TCGdex
   ✗ M7: Aura Seeker (2026-11-27) : 114 cartes chez TCGplayer, extension absente de TCGdex → ajoutée
@@ -44,6 +44,6 @@ TCGplayer (ja) : 41 groupes récents comparés à TCGdex
   ⚠ M-P Promotional Cards → M-P : TCGdex 132 / TCGplayer 164 → 32 ajoutées (052/M-P, 082/M-P, 152/M-P, 083/M-P, 084/M-P, 135/M-P…)
   ⚠ m1L: Mega Brave → M1L : TCGdex 92 / TCGplayer 93 → 1 ajoutées (151/165)
   ✗ MA: Premium Trainer Box MEGA (2025-08-01) : 43 cartes chez TCGplayer, extension absente de TCGdex → ajoutée
-  ✗ Vending Machine cards Series 3 (Green) (2026-12-08) : 5 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
+  ✗ Vending Machine cards Series 3 (Green) (2026-12-09) : 5 cartes chez TCGplayer, extension absente de TCGdex (ignorée : pas une extension numérotée)
 
 Cartes ajoutées (absentes de TCGdex) : 309 dans 7 extensions nouvelles + extensions incomplètes
