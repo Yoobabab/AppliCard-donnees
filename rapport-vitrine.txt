@@ -32,4 +32,4 @@ Baisses :
   ecard2-38 Tentacruel (Aquapolis) 71.98 € · bas 9.89 · moy 164.86 · 1j 11 · 7j 59.4 · 30j 138.6 · var -57.1
   ex8-8 Gyarados (Deoxys) 48.04 € · bas 7.99 · moy 37.53 · 1j 29.95 · 7j 41.49 · 30j 95.07 · var -56.4
   ex2-97 Kabutops ex (Sandstorm) 72.3 € · bas 9.99 · moy 49.27 · 1j 25 · 7j 45.77 · 30j 104.45 · var -56.2
-Durée : 3 s
+Durée : 1 s
