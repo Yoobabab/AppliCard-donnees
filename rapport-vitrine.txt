@@ -3,33 +3,33 @@ Fiches lues cette nuit : 0 / 0 à lire ; correspondances connues : 20215
 Vitrine : 40 plus chères (1re : Lugia 4988.17 €), 30 hausses, 30 baisses, 30 cartes de Delta Reign, 30th Celebration, 30th Classic Collection
 Plus chères :
   ecard2-149 Lugia (Aquapolis) 4988.17 € · bas 750 · moy 3450 · 1j 3450 · 7j 3937.5 · 30j 3451.38 · var 14.1
-  ecard3-146 Charizard (Skyridge) 4441.75 € · bas 550 · moy 3275 · 1j 3850 · 7j 5553.11 · 30j 4142.94 · var 34
-  ecard3-10 Gengar (Skyridge) 3661.1 € · bas 529.99 · moy 1329.87 · 1j 1000 · 7j 1129.17 · 30j 3779.18 · var null
+  ecard3-146 Charizard (Skyridge) 4441.75 € · bas 669.99 · moy 3275 · 1j 3850 · 7j 5553.11 · 30j 4142.94 · var 34
+  ecard3-10 Gengar (Skyridge) 3255.64 € · bas 529.99 · moy 1329.87 · 1j 2900 · 7j 1497.03 · 30j 3857.96 · var null
   ex5.5-4 Mudkip (Poké Card Creator Pack) 2911.86 € · bas null · moy 8500 · 1j 3500 · 7j 1430.83 · 30j 1430.83 · var null
-  ecard3-32 Umbreon (Skyridge) 2530.89 € · bas 599.9 · moy 1850 · 1j 1850 · 7j 2034.87 · 30j 1801.25 · var 13
-  30th-R Mew (30th Celebration) 2291.18 € · bas 1690 · moy 2408.18 · 1j 3300 · 7j 2366.67 · 30j 2730.65 · var -13.3
-  sv08.5-161 Umbreon ex (Prismatic Evolutions) 2243.1 € · bas 699 · moy 1419.7 · 1j 9099.99 · 7j 1695.36 · 30j 1286.36 · var 31.8
+  30th-R Mew (30th Celebration) 2291.18 € · bas 2200 · moy 2408.18 · 1j 3300 · 7j 2366.67 · 30j 2730.65 · var -13.3
+  sv08.5-161 Umbreon ex (Prismatic Evolutions) 2195.27 € · bas 500 · moy 1419.7 · 1j 1608.32 · 7j 1856.81 · 30j 1318.88 · var 40.8
+  ecard3-32 Umbreon (Skyridge) 2160.39 € · bas 599.9 · moy 1850 · 1j 585 · 7j 2001.74 · 30j 1791.1 · var 11.8
   30th-B Mew (30th Celebration) 2119.28 € · bas 1800 · moy 2491.66 · 1j 2900 · 7j 2112.4 · 30j 2337.63 · var -9.6
-  30th-G Mew (30th Celebration) 1953.17 € · bas 2000 · moy 2442.15 · 1j 3 · 7j 1700.38 · 30j 2215.06 · var -23.2
-  sm9-165 Gengar & Mimikyu GX (Team Up) 1793.83 € · bas 200 · moy 3209.3 · 1j 799.99 · 7j 2371.14 · 30j 1305.6 · var 81.6
+  30th-G Mew (30th Celebration) 2005.89 € · bas 2299.99 · moy 2442.15 · 1j 2416.67 · 7j 1900.3 · 30j 2231.4 · var -14.8
+  swsh7-215 Umbreon VMAX (Evolving Skies) 1810.26 € · bas 250 · moy 1974.58 · 1j 2523.65 · 7j 1808.72 · 30j 1863.75 · var -3
+  sm9-165 Gengar & Mimikyu GX (Team Up) 1793.83 € · bas 200 · moy 2439.37 · 1j 799.99 · 7j 2371.14 · 30j 1305.6 · var 81.6
   ex6-105 Charizard ex (FireRed & LeafGreen) 1773.9 € · bas 89 · moy 259.67 · 1j 80 · 7j 1103.77 · 30j 811.82 · var null
-  swsh7-215 Umbreon VMAX (Evolving Skies) 1680.95 € · bas 250 · moy 1974.58 · 1j 490 · 7j 1802.78 · 30j 1828.4 · var -1.4
 Hausses :
+  base1-5 Clefairy (Base Set) 109.41 € · bas 3 · moy 61.59 · 1j 597.57 · 7j 144.85 · 30j 58.51 · var 147.6
   ex15-91 Dragonite ex δ (Dragon Frontiers) 481.81 € · bas 65 · moy 184.6 · 1j 110 · 7j 653.11 · 30j 266.26 · var 145.3
   col1-19 Palkia (Call of Legends) 252.24 € · bas 59.99 · moy 337.37 · 1j 200 · 7j 373.92 · 30j 169.82 · var 120.2
   2015xy-5 Mudkip (McDonald's Collection 2015) 25.8 € · bas 0.25 · moy 99.99 · 1j 50.5 · 7j 27.44 · 30j 12.59 · var 118
-  dp5-11 Palkia (Majestic Dawn) 36.48 € · bas 0.7 · moy 25.69 · 1j 4 · 7j 43.93 · 30j 20.27 · var 116.7
-  sm1-140 Espeon GX (Sun & Moon) 69.58 € · bas 4.99 · moy 56.11 · 1j 20 · 7j 78.09 · 30j 36.41 · var 114.5
   col1-9 Ho-Oh (Call of Legends) 481.81 € · bas 150 · moy 170 · 1j 99.99 · 7j 751.27 · 30j 350.3 · var 114.5
+  sm1-140 Espeon GX (Sun & Moon) 68.76 € · bas 4.99 · moy 56.11 · 1j 29.95 · 7j 78.09 · 30j 36.46 · var 114.2
   ex7-103 Rocket's Sneasel ex (Team Rocket Returns) 435.23 € · bas 48 · moy 155.43 · 1j 155.43 · 7j 510.96 · 30j 239.14 · var 113.7
   col1-88 Grass Energy (Call of Legends) 29.88 € · bas 29.9 · moy null · 1j 12 · 7j 28.17 · 30j 13.25 · var 112.6
 Baisses :
-  hgss4-91 Absol (Triumphant) 86.61 € · bas 15 · moy 62.81 · 1j 115 · 7j 58.24 · 30j 141.15 · var -58.7
-  xy9-117 Espeon EX (BREAKpoint) 55.34 € · bas 12 · moy 55.99 · 1j 86 · 7j 57.89 · 30j 137.21 · var -57.8
   col1-20 Rayquaza (Call of Legends) 768.25 € · bas 130 · moy 426.33 · 1j 80 · 7j 480.57 · 30j 1137.94 · var -57.8
+  si1-7 Ledyba (Southern Islands) 43.99 € · bas 15 · moy 36.24 · 1j 23 · 7j 32.41 · 30j 75.5 · var -57.1
+  hgss4-91 Absol (Triumphant) 64.13 € · bas 15 · moy 62.81 · 1j 68 · 7j 59.27 · 30j 137.77 · var -57
   ex8-8 Gyarados (Deoxys) 48.04 € · bas 7.99 · moy 42.94 · 1j 29.95 · 7j 41.49 · 30j 95.07 · var -56.4
-  ex2-97 Kabutops ex (Sandstorm) 72.3 € · bas 9.99 · moy 40.7 · 1j 25 · 7j 45.77 · 30j 104.45 · var -56.2
+  smp-SM232 Pikachu GX (SM Black Star Promos) 24.52 € · bas 4.99 · moy 21.1 · 1j 8.53 · 7j 21.81 · 30j 49.82 · var -56.2
   ex3-97 Rayquaza ex (Dragon) 272.53 € · bas 45 · moy 185.61 · 1j 170 · 7j 185.61 · 30j 420.03 · var -55.8
-  ecard2-H08 Entei (Aquapolis) 31.19 € · bas 5 · moy 17.84 · 1j 7.98 · 7j 20.83 · 30j 46.16 · var -54.9
+  neo4-2 Dark Crobat (Neo Destiny) 52.92 € · bas 17.99 · moy 44.37 · 1j 24.16 · 7j 33.85 · 30j 76.46 · var -55.7
   dp7-102 Charmeleon (Stormfront) 29.9 € · bas 7.99 · moy 33.33 · 1j 16 · 7j 28.71 · 30j 63.13 · var -54.5
-Durée : 3 s
+Durée : 1 s
