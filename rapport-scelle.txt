@@ -1,4 +1,4 @@
-Scellé : 5293 produits ({"b":849,"d":649,"k":561,"r":13,"t":582,"e":174,"c":1140,"p":700,"o":28,"l":563,"g":34}), 2279 avec image TCGplayer (43 %, dont 174 au 2e passage), 686 groupes TCGplayer lus, 3221 produits scellés TCGplayer.
+Scellé : 5293 produits ({"b":849,"d":649,"k":561,"r":13,"t":582,"e":174,"c":1140,"p":700,"o":28,"l":563,"g":34}), 2284 avec image TCGplayer (43 %, dont 174 au 2e passage), 686 groupes TCGplayer lus, 3228 produits scellés TCGplayer.
 Exemples du 2e passage :
   EX Deoxys Booster  →  Deoxys Booster Pack
   EX Emerald Booster  →  Emerald Booster Pack
@@ -27,8 +27,8 @@ Exemples du 2e passage :
   BREAKthrough Elite Trainer Box (Mega Mewtwo Y)  →  Elite Trainer Box [Mewtwo Y]
 2026-12 c 30th Celebration Sam's Club 4-Pack Mini Tin Bundle — 0 € — img 0
 2026-12 b Wild Blaze Mega Battle Jumbo Pack — 0 € — img 0
-2026-12 b McDonald's Collection 2026 Booster — 0 € — img 0
-2026-12 d 30th Celebration JP Starter Sets: 9 Set Collection — 169.95 € — img 0
+2026-12 b McDonald's Collection 2026 Booster — 5 € — img 0
+2026-12 d 30th Celebration JP Starter Sets: 9 Set Collection — 167.12 € — img 0
 2026-12 l Swords of Justice 2-Pack Blister — 0 € — img 0
 2026-12 l Legendary Birds 2-Pack Blister — 0 € — img 0
 2026-12 l Legendary Treasures: 3-Pack Blister (Eevee) — 0 € — img 0
