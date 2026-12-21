@@ -7,29 +7,29 @@ Plus chères :
   ecard3-32 Umbreon (Skyridge) 3101.57 € · bas 599.9 · moy 3211.66 · 1j 7199.99 · 7j 2851.99 · 30j 1956.25 · var 45.8
   ex5.5-4 Mudkip (Poké Card Creator Pack) 2911.86 € · bas null · moy 8500 · 1j 3500 · 7j 1430.83 · 30j 1430.83 · var null
   ecard3-10 Gengar (Skyridge) 2819.13 € · bas 529.99 · moy 1329.87 · 1j 900 · 7j 1541.31 · 30j 3841.3 · var null
-  30th-R Mew (30th Celebration) 2451.33 € · bas 2400 · moy 2408.18 · 1j 3750 · 7j 2577.78 · 30j 2755.51 · var -6.4
-  sv08.5-161 Umbreon ex (Prismatic Evolutions) 2302.91 € · bas 650 · moy 1419.7 · 1j 2792.5 · 7j 2205.45 · 30j 1430.08 · var 54.2
+  30th-R Mew (30th Celebration) 2619.14 € · bas 2400 · moy 2408.18 · 1j 3899 · 7j 2724.88 · 30j 2777.46 · var -1.9
+  sv08.5-161 Umbreon ex (Prismatic Evolutions) 2302.91 € · bas 690 · moy 1419.7 · 1j 2792.5 · 7j 2205.45 · 30j 1430.08 · var 54.2
   sm9-170 Latias & Latios GX (Team Up) 2134.85 € · bas 420 · moy 2324.88 · 1j 7850 · 7j 2199.86 · 30j 2071.25 · var 6.2
-  30th-B Mew (30th Celebration) 2119.28 € · bas 1800 · moy 2491.66 · 1j 2900 · 7j 2112.4 · 30j 2337.63 · var -9.6
-  30th-G Mew (30th Celebration) 2015.97 € · bas 2299.99 · moy 2442.15 · 1j 2175 · 7j 1832.8 · 30j 2229.92 · var -17.8
+  30th-B Mew (30th Celebration) 2107.26 € · bas 1800 · moy 2491.66 · 1j 2399.99 · 7j 2147.77 · 30j 2340.02 · var -8.2
+  30th-G Mew (30th Celebration) 2089.59 € · bas 2299.99 · moy 2442.15 · 1j 2730 · 7j 1895.8 · 30j 2242.74 · var -15.5
   swsh7-215 Umbreon VMAX (Evolving Skies) 1810.26 € · bas 250 · moy 1974.58 · 1j 2523.65 · 7j 1808.72 · 30j 1863.75 · var -3
-  ex6-105 Charizard ex (FireRed & LeafGreen) 1773.9 € · bas 89 · moy 259.67 · 1j 80 · 7j 1103.77 · 30j 811.82 · var null
+  ex6-105 Charizard ex (FireRed & LeafGreen) 1773.9 € · bas 105 · moy 259.67 · 1j 80 · 7j 1103.77 · 30j 811.82 · var null
 Hausses :
   smp-SM219 Entei (SM Black Star Promos) 62.22 € · bas 14 · moy 33.87 · 1j 39.99 · 7j 84.81 · 30j 33.99 · var 149.5
   ecard2-114 Togepi (Aquapolis) 27.3 € · bas 0.48 · moy 18.7 · 1j 4.56 · 7j 27.74 · 30j 11.17 · var 148.3
   ex15-91 Dragonite ex δ (Dragon Frontiers) 481.81 € · bas 65 · moy 184.6 · 1j 110 · 7j 653.11 · 30j 266.26 · var 145.3
   pop1-5 Swampert (POP Series 1) 25.7 € · bas 2.5 · moy 15.68 · 1j 85 · 7j 26.86 · 30j 11.58 · var 132
   col1-19 Palkia (Call of Legends) 252.24 € · bas 59.99 · moy 337.37 · 1j 200 · 7j 373.92 · 30j 169.82 · var 120.2
-  sm11-78 Latios GX (Unified Minds) 33.88 € · bas 1 · moy 22.53 · 1j 2.5 · 7j 44.53 · 30j 20.3 · var 119.4
+  sm11-78 Latios GX (Unified Minds) 31.65 € · bas 1 · moy 22.53 · 1j 9.99 · 7j 44.4 · 30j 20.34 · var 118.3
   2015xy-5 Mudkip (McDonald's Collection 2015) 25.8 € · bas 0.25 · moy 99.99 · 1j 50.5 · 7j 27.44 · 30j 12.59 · var 118
   col1-9 Ho-Oh (Call of Legends) 481.81 € · bas 150 · moy 170 · 1j 99.99 · 7j 751.27 · 30j 350.3 · var 114.5
 Baisses :
+  smp-SM79 Shining Celebi (SM Black Star Promos) 34.26 € · bas 7.9 · moy 64.43 · 1j 37.99 · 7j 32.89 · 30j 82.21 · var -60
   sm8-207 Lugia GX (Lost Thunder) 119.35 € · bas 19.9 · moy 100 · 1j 110 · 7j 90.55 · 30j 218.1 · var -58.5
-  col1-20 Rayquaza (Call of Legends) 768.25 € · bas 130 · moy 426.33 · 1j 80 · 7j 480.57 · 30j 1137.94 · var -57.8
   ecard2-34 Slowking (Aquapolis) 80.66 € · bas 40 · moy 102.55 · 1j 110 · 7j 77.69 · 30j 183.81 · var -57.7
-  hgss4-91 Absol (Triumphant) 64.13 € · bas 15 · moy 80.05 · 1j 68 · 7j 59.27 · 30j 137.77 · var -57
   ex8-8 Gyarados (Deoxys) 48.04 € · bas 7.99 · moy 42.94 · 1j 29.95 · 7j 41.49 · 30j 95.07 · var -56.4
   ex3-97 Rayquaza ex (Dragon) 272.53 € · bas 45 · moy 185.61 · 1j 170 · 7j 185.61 · 30j 420.03 · var -55.8
   ex13-100 Mew ex (Holon Phantoms) 254.16 € · bas 50 · moy 196.56 · 1j 74.99 · 7j 168.71 · 30j 377.79 · var -55.3
   ex4-97 Jirachi (Team Magma vs Team Aqua) 90.09 € · bas 10 · moy 43.62 · 1j 120 · 7j 58.42 · 30j 130.41 · var -55.2
+  dp7-102 Charmeleon (Stormfront) 29.9 € · bas 7.99 · moy 28.71 · 1j 16 · 7j 28.71 · 30j 63.13 · var -54.5
 Durée : 3 s
