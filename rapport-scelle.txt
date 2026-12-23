@@ -1,4 +1,4 @@
-Scellé : 5316 produits ({"b":852,"d":650,"k":561,"r":13,"t":586,"e":174,"c":1154,"p":700,"o":28,"l":564,"g":34}), 2284 avec image TCGplayer (43 %, dont 174 au 2e passage), 686 groupes TCGplayer lus, 3229 produits scellés TCGplayer.
+Scellé : 5316 produits ({"b":852,"d":650,"k":561,"r":13,"t":586,"e":174,"c":1154,"p":700,"o":28,"l":564,"g":34}), 2284 avec image TCGplayer (43 %, dont 174 au 2e passage), 686 groupes TCGplayer lus, 3230 produits scellés TCGplayer.
 Exemples du 2e passage :
   EX Deoxys Booster  →  Deoxys Booster Pack
   EX Emerald Booster  →  Emerald Booster Pack
