@@ -1,4 +1,4 @@
-Scellé : 5316 produits ({"b":852,"d":650,"k":561,"r":13,"t":586,"e":174,"c":1154,"p":700,"o":28,"l":564,"g":34}), 2286 avec image TCGplayer (43 %, dont 175 au 2e passage), 685 groupes TCGplayer lus, 3237 produits scellés TCGplayer.
+Scellé : 5316 produits ({"b":852,"d":650,"k":561,"r":13,"t":586,"e":174,"c":1154,"p":700,"o":28,"l":564,"g":34}), 2286 avec image TCGplayer (43 %, dont 175 au 2e passage), 685 groupes TCGplayer lus, 3243 produits scellés TCGplayer.
 Exemples du 2e passage :
   EX Deoxys Booster  →  Deoxys Booster Pack
   EX Emerald Booster  →  Emerald Booster Pack
@@ -50,8 +50,8 @@ Exemples du 2e passage :
 2026-12 b Play! Pokémon Prize Pack Series Ten Booster — 0 € — img 0
 2026-12 c 30th Celebration Sam's Club 4-Pack Mini Tin Bundle — 0 € — img 0
 2026-12 b Wild Blaze Mega Battle Jumbo Pack — 0 € — img 0
-2026-12 b McDonald's Collection 2026 Booster — 7.45 € — img 0
-2026-12 d 30th Celebration JP Starter Sets: 9 Set Collection — 160.39 € — img 0
+2026-12 b McDonald's Collection 2026 Booster — 7.98 € — img 0
+2026-12 d 30th Celebration JP Starter Sets: 9 Set Collection — 157.91 € — img 0
 2026-12 l Swords of Justice 2-Pack Blister — 0 € — img 0
 2026-12 l Legendary Birds 2-Pack Blister — 0 € — img 0
 2026-12 l Legendary Treasures: 3-Pack Blister (Eevee) — 0 € — img 0
