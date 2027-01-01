@@ -10,26 +10,26 @@ Plus chères :
   30th-R Mew (30th Celebration) 2821.41 € · bas 2000 · moy 2996.08 · 1j 1900 · 7j 3399.86 · 30j 2813.51 · var 20.8
   ecard3-10 Gengar (Skyridge) 2646.19 € · bas 529.99 · moy 1559 · 1j 1345 · 7j 1376.31 · 30j 3685.39 · var null
   30th-G Mew (30th Celebration) 2089.59 € · bas 1699 · moy 2339.44 · 1j 2730 · 7j 1895.8 · 30j 2242.74 · var -15.5
+  swsh7-215 Umbreon VMAX (Evolving Skies) 1978.17 € · bas 500 · moy 1916.73 · 1j 1999.67 · 7j 1782.5 · 30j 1817.28 · var -1.9
   sm9-170 Latias & Latios GX (Team Up) 1962.44 € · bas 420 · moy 2178.43 · 1j 900 · 7j 2278.43 · 30j 2055.12 · var 10.9
-  swsh7-215 Umbreon VMAX (Evolving Skies) 1855.01 € · bas 500 · moy 1916.73 · 1j 1999.67 · 7j 1782.5 · 30j 1817.28 · var -1.9
   ex6-105 Charizard ex (FireRed & LeafGreen) 1769.47 € · bas 75 · moy 515 · 1j 1350 · 7j 1246.28 · 30j 857.54 · var 45.3
   sm9-165 Gengar & Mimikyu GX (Team Up) 1630.1 € · bas 195 · moy 2439.37 · 1j 293.99 · 7j 2223.85 · 30j 1305.12 · var 70.4
 Hausses :
   smp-SM219 Entei (SM Black Star Promos) 62.22 € · bas 14 · moy 39.99 · 1j 39.99 · 7j 84.81 · 30j 33.99 · var 149.5
   ex15-91 Dragonite ex δ (Dragon Frontiers) 477.36 € · bas 65 · moy 101.33 · 1j 95 · 7j 659.71 · 30j 267.68 · var 146.5
-  pop1-5 Swampert (POP Series 1) 26.23 € · bas 1.75 · moy 31.66 · 1j 15 · 7j 27.48 · 30j 11.92 · var 130.5
-  pl1-3 Blaziken (Platinum) 30.89 € · bas 1 · moy 22.98 · 1j 9.98 · 7j 29.73 · 30j 12.93 · var 129.9
+  pop1-5 Swampert (POP Series 1) 25.28 € · bas 1.75 · moy 31.66 · 1j 15 · 7j 27.48 · 30j 11.92 · var 130.5
+  pl1-3 Blaziken (Platinum) 28.75 € · bas 1 · moy 22.98 · 1j 9.98 · 7j 29.73 · 30j 12.93 · var 129.9
   col1-19 Palkia (Call of Legends) 252.24 € · bas 49.99 · moy 337.37 · 1j 200 · 7j 373.92 · 30j 169.82 · var 120.2
   pl3-26 Dusknoir FB (Supreme Victors) 21.73 € · bas 1.99 · moy 23.41 · 1j 6.77 · 7j 21.44 · 30j 10.09 · var 112.5
   bw9-118 Sigilyph (Plasma Freeze) 170.32 € · bas 29.98 · moy 119.67 · 1j 55 · 7j 212.43 · 30j 100.3 · var 111.8
-  base1-58 Pikachu (Base Set) 22.38 € · bas 0.1 · moy 11.68 · 1j 23.93 · 7j 25.39 · 30j 12 · var 111.6
+  base1-58 Pikachu (Base Set) 21.61 € · bas 0.1 · moy 11.68 · 1j 23.93 · 7j 25.39 · 30j 12 · var 111.6
 Baisses :
   ex12-10 Mew (Legend Maker) 53.13 € · bas 12 · moy 92.45 · 1j 50 · 7j 42.75 · 30j 104.02 · var -58.9
-  ex13-100 Mew ex (Holon Phantoms) 192 € · bas 50 · moy 172.5 · 1j 68 · 7j 157.57 · 30j 376.97 · var -58.2
+  hgss3-81 Espeon (Undaunted) 103.64 € · bas 15 · moy 84.77 · 1j 39.99 · 7j 66.63 · 30j 160.21 · var -58.4
+  ex13-100 Mew ex (Holon Phantoms) 192 € · bas 35 · moy 172.5 · 1j 68 · 7j 157.57 · 30j 376.97 · var -58.2
   ecard2-34 Slowking (Aquapolis) 80.66 € · bas 40 · moy 94.99 · 1j 110 · 7j 77.69 · 30j 183.81 · var -57.7
-  ex3-97 Rayquaza ex (Dragon) 272.53 € · bas 40 · moy 180.5 · 1j 170 · 7j 185.61 · 30j 420.03 · var -55.8
+  ex3-97 Rayquaza ex (Dragon) 205.18 € · bas 40 · moy 180.5 · 1j 170 · 7j 185.61 · 30j 420.03 · var -55.8
   ex14-93 Groudon ex (Crystal Guardians) 67.41 € · bas 25 · moy 37.66 · 1j 39.95 · 7j 44.37 · 30j 100.22 · var -55.7
   ex3-89 Ampharos ex (Dragon) 72.17 € · bas 8 · moy 48.33 · 1j 179 · 7j 48.33 · 30j 109.19 · var -55.7
-  ex3-95 Magcargo ex (Dragon) 24.59 € · bas 4.7 · moy 24.55 · 1j 34.95 · 7j 22.75 · 30j 49.76 · var -54.3
-  xy8-60 Gengar (BREAKthrough) 28.11 € · bas 2 · moy 32.42 · 1j 18.5 · 7j 20.39 · 30j 44.01 · var -53.7
+  ex3-95 Magcargo ex (Dragon) 21.37 € · bas 4.7 · moy 24.55 · 1j 34.95 · 7j 22.75 · 30j 49.76 · var -54.3
 Durée : 3 s
